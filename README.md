@@ -1,8 +1,6 @@
 # Computassic-Videos
 
-Repositorio independiente para la producción de **videos largos de YouTube (16:9)** de divulgación profunda en **ciencias de la computación y matemáticas**, animados con **Manim Community Edition** y gestionados con **`uv`**.
-
-> Este proyecto es completamente independiente de `Computassic-Shorts` (enfocado en Shorts verticales 9:16).
+Repositorio independiente para la producción de videos de divulgación profunda en **ciencias de la computación y matemáticas**, animados con **Manim Community Edition**.
 
 ## Estructura del repositorio
 
