@@ -1,0 +1,25 @@
+Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)
+
+Copyright (c) 2026 Joel Esteban Diaz Arévalo
+
+All creative content in this repository — including episode narratives/briefs
+(`episodes/*/brief.md`), documentation (`docs/`), visual assets (`assets/`),
+and rendered videos (`output/`) — is licensed under **CC BY-NC-ND 4.0**.
+
+Official license text (legal code):
+https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode
+Human-readable summary:
+https://creativecommons.org/licenses/by-nc-nd/4.0/
+SPDX Identifier: `CC-BY-NC-ND-4.0`
+
+Summary of key terms (non-binding; the official legal code above governs):
+- **Attribution (BY):** You must give appropriate credit to the author.
+- **NonCommercial (NC):** You may not use the material for commercial purposes
+  without separate written permission from the author.
+- **NoDerivatives (ND):** If you remix, transform, or build upon the material,
+  you may not distribute the modified material.
+- **Commercial rights:** All commercial rights are exclusively reserved by
+  Joel Esteban Diaz Arévalo.
+
+Source code (`core/`, `scripts/`, `episodes/*/scenes/`) is covered separately
+by `LICENSE` (`PolyForm Noncommercial License 1.0.0`).

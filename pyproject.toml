@@ -1,0 +1,16 @@
+[project]
+name = "computassic-videos"
+version = "0.1.0"
+description = "Long-form 16:9 YouTube animations for Computer Science and Mathematics using Manim Community Edition."
+readme = "README.md"
+requires-python = ">=3.10,<3.15"
+license = { file = "LICENSE" }
+authors = [
+    { name = "Joel Esteban Diaz Arévalo" },
+]
+dependencies = [
+    "manim>=0.18",
+]
+
+[tool.uv]
+package = false

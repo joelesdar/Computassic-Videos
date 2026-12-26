@@ -1,0 +1,28 @@
+# Python virtual environments & local tool pins
+.python-version
+.venv
+.venv-wsl
+uv.toml
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Manim & render outputs
+output/
+media/
+
+# Local overrides & secrets
+.env
+.env.local
+.env.*.local
+manim.local.cfg
+*.local.ps1
+*.local.sh
+
+# Editors & OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
