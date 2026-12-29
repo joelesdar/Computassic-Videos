@@ -47,7 +47,7 @@ En equipos Windows con **Smart App Control** activo (`os error 4551`), el entorn
 Sincronización inicial (usando `.venv-wsl` para no mezclar entornos con Windows):
 
 ```bash
-cd /mnt/c/Users/Joel/Documents/Proyectos+/Computassic-Videos
+cd /mnt/c/Users/Joel/Documents/Proyectos+/Manim/Computassic-Videos
 export UV_PROJECT_ENVIRONMENT=.venv-wsl
 uv sync
 ```

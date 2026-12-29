@@ -1,12 +1,12 @@
 # Estado — `ep00_template`
 
-- **Última actualización:** 2026-12-26
+- **Última actualización:** 2026-12-28
 - **Estado general:** `template`
 
 ## Escenas
 
 ### Aprobadas (`approved`)
-- (ninguna)
+- `TituloArquitectura` (`episodes/ep00_template/scenes/titulo_arquitectura.py`) — estética de plano de construcción (usando el preset reutilizable `core/components/blueprint.py`, título blanco, duración 3.0 s). Renderizado en `--production` (`output/production/TituloArquitectura.mp4`, 1080p60).
 
 ### En revisión (`in-review`)
 - (ninguna)
@@ -21,4 +21,4 @@
 - Ninguno.
 
 ## Próximo paso exacto
-Ejecutar `export UV_PROJECT_ENVIRONMENT=.venv-wsl` y `uv sync` en WSL2, y luego correr `./scripts/render.sh episodes/ep00_template/scenes/demo_16x9.py Demo16x9` para validar LaTeX, `CMU Serif`, `CMU Typewriter Text` y la paleta 3Blue1Brown.
+Duplicar `ep00_template` para iniciar el primer episodio productivo (`ep01`), o continuar añadiendo escenas.

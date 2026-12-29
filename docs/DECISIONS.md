@@ -12,3 +12,4 @@ Registro breve y cronológico de decisiones técnicas y artísticas para evitar 
 | 2026-12-26 | Tipografía | `CMU Serif` (texto), `CMU Typewriter Text` (código), LaTeX / Computer Modern (`MathTex`) | Coherencia visual académica estilo 3b1b y soporte nativo en `fonts-cmu` (WSL2). |
 | 2026-12-26 | Licencias | Código bajo `PolyForm Noncommercial 1.0.0`; contenido bajo `CC BY-NC-ND 4.0` | Permitir uso educativo/no comercial reservando al autor todos los derechos comerciales. |
 | 2026-12-26 | Line endings | `.gitattributes` fuerza `LF` en `*.sh` y `*.py`, y `CRLF` en `*.ps1` | Evitar fallos al ejecutar `scripts/render.sh` en WSL2/Linux tras editar desde Windows. |
+| 2026-12-28 | Tema Blueprint | Preset reutilizable en `core/components/blueprint.py` con margen 5% (`16×9` mayor, `4×4` menor) | Alinear la malla exactamente a píxeles enteros en `1920×1080` (`108×108 px` y `27×27 px`) sin *moiré* y reutilizarlo entre episodios. |

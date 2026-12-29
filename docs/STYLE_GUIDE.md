@@ -52,3 +52,15 @@ Se pueden usar las escalas `_A`–`_E` de Manim (`BLUE_A`..`BLUE_E`, `TEAL_A`..`
 - **Énfasis:** `Indicate`, `Circumscribe` o cambio temporal de color hacia `YELLOW_FOCUS`.
 - **Pausas (`wait`):** deja respirar la idea después de cada transformación clave (`0.8s–2.0s` según complejidad).
 - **Cámara dinámica:** en `MovingCameraScene`, haz paneos/zooms suaves (`self.camera.frame.animate...`) con `run_time >= 1.2s`.
+
+## 5. Tema opcional: Plano de arquitectura (*Blueprint*)
+
+Para portadas de sección o escenas con estética de plano técnico, reutiliza `core/components/blueprint.py` (`setup_blueprint_scene(self)`):
+
+| Parámetro | Valor |
+| --- | --- |
+| Fondo degradado radial | `#0A6CF5` (centro) → `#023EC8` (bordes) |
+| Marco exterior (margen 5% YouTube) | `12.80 × 7.20` (`1728 × 972 px`; `96 px` L/R, `54 px` T/B), `#6BD4FF`, `stroke_width = 4.0`, `opacity = 0.95` |
+| Cuadrícula mayor (`16 × 9`) | Celdas de `0.80` (`108 × 108 px`), `#8BE0FF`, `stroke_width = 1.6`, `opacity = 0.48` |
+| Cuadrícula menor (`4 × 4` por cuadro mayor) | Celdas de `0.20` (`27 × 27 px`, píxeles enteros sin *aliasing*), `#8BE0FF`, `stroke_width = 0.65`, `opacity = 0.22` |
+| Texto recomendado | `TEXT_PRIMARY` (`#FFFFFF`) en Computer Modern (`use_latex=True`) o `CMU Serif` |
